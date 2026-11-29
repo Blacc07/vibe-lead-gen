@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:46:34.622935+00:00",
+  "generated_at": "2026-11-29T17:00:45.941448+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -903,14 +903,21 @@
       "outreach_message": "Hey symm_io — noticed SYMMIO is showing about $68,466 in 24h DEX volume and $464,956 in pool liquidity. Thought it could be a good time to explore a perp market for $SYMM with Vibe Trading. Open to a quick chat?",
       "outreach_assigned_at": "2026-11-28T21:46:34.622920+00:00",
       "outreach_status": "assigned"
+    },
+    "steady": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey Steadypad_fun — curious, does Steady have plans for a perp market for $STEADY? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-11-29T17:00:45.941428+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_02",
     "VIBE_DM_06",
     "VIBE_DM_03",
     "VIBE_DM_01",
     "VIBE_DM_01",
-    "VIBE_DM_03"
+    "VIBE_DM_03",
+    "VIBE_DM_07"
   ]
 }
