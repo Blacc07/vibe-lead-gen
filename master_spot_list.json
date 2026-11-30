@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-29T00:00:45.662591+00:00",
+  "generated_at": "2026-11-30T01:00:52.187730+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1250,
       "perp_markets": 554,
-      "total_markets": 4715
+      "total_markets": 4683
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1586,
-      "perp_markets": 1184,
-      "total_markets": 2830
+      "spot_markets": 1575,
+      "perp_markets": 1179,
+      "total_markets": 2814
     },
     "gate": {
       "status": "success",
       "spot_markets": 2134,
       "perp_markets": 1043,
-      "total_markets": 6515
+      "total_markets": 6505
     },
     "bitget": {
       "status": "success",
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-11-29T00:00:45.095846+00:00"
+    "generated_at": "2026-11-30T01:00:51.136309+00:00"
   },
-  "total_unique_spot_base_symbols": 5866,
+  "total_unique_spot_base_symbols": 5858,
   "symbols": [
     "0G",
     "1000BONK",
@@ -305,7 +305,6 @@
     "ASTER",
     "ASTER3L",
     "ASTER3S",
-    "ASTOCK",
     "ASTR",
     "ASTSON",
     "AT",
@@ -600,7 +599,6 @@
     "CHIP3S",
     "CHIRP",
     "CHO",
-    "CHOO",
     "CHR",
     "CHZ",
     "CIENON",
@@ -693,7 +691,6 @@
     "CTP",
     "CTR",
     "CTSI",
-    "CTX",
     "CUDIS",
     "CVAULTCORE",
     "CVC",
@@ -1193,7 +1190,6 @@
     "ITHACA",
     "IVVG",
     "IZI",
-    "JAGENT",
     "JANET",
     "JASMY",
     "JCT",
@@ -1285,7 +1281,6 @@
     "LADYS",
     "LAIKAL2",
     "LAIR",
-    "LALA",
     "LAPTOP",
     "LAT",
     "LAVA",
@@ -1509,7 +1504,6 @@
     "MSTRON",
     "MSTRX",
     "MTL",
-    "MTO",
     "MTOS",
     "MTV",
     "MTX",
@@ -5370,7 +5364,6 @@
     "TOLLY",
     "TONNY",
     "TOP",
-    "TORN",
     "TOSHI",
     "TOSHI3L",
     "TOSHI3S",
@@ -5857,7 +5850,6 @@
     "XTEM",
     "XTER",
     "XTLT",
-    "XTM",
     "XTMF",
     "XTQQQ",
     "XTSEM",
