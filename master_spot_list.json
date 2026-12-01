@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-30T01:00:52.187730+00:00",
+  "generated_at": "2026-12-01T02:00:49.667110+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1250,
-      "perp_markets": 554,
-      "total_markets": 4683
+      "perp_markets": 558,
+      "total_markets": 4617
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1575,
+      "spot_markets": 1569,
       "perp_markets": 1179,
-      "total_markets": 2814
+      "total_markets": 2808
     },
     "gate": {
       "status": "success",
-      "spot_markets": 2134,
+      "spot_markets": 2135,
       "perp_markets": 1043,
-      "total_markets": 6505
+      "total_markets": 6474
     },
     "bitget": {
       "status": "success",
@@ -28,9 +28,9 @@
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 973,
+      "spot_markets": 969,
       "perp_markets": 729,
-      "total_markets": 1703
+      "total_markets": 1699
     },
     "kucoinfutures": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 599,
-      "perp_markets": 1210,
-      "total_markets": 3664
+      "spot_markets": 598,
+      "perp_markets": 1218,
+      "total_markets": 3673
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-11-30T01:00:51.136309+00:00"
+    "generated_at": "2026-12-01T02:00:48.915178+00:00"
   },
-  "total_unique_spot_base_symbols": 5858,
+  "total_unique_spot_base_symbols": 5857,
   "symbols": [
     "0G",
     "1000BONK",
@@ -1005,7 +1005,6 @@
     "GLMR",
     "GLWG",
     "GLWON",
-    "GM",
     "GME",
     "GMEE",
     "GMEON",
@@ -1307,6 +1306,7 @@
     "LINK5L",
     "LINK5S",
     "LIQUIDIUM",
+    "LIQUIDV",
     "LISTA",
     "LIT",
     "LIT3L",
@@ -1388,7 +1388,6 @@
     "MARSCOIN",
     "MART",
     "MASK",
-    "MASKSOL",
     "MASS",
     "MAT",
     "MATCH",
@@ -1602,7 +1601,6 @@
     "NOK3S",
     "NOKON",
     "NOM",
-    "NOMA",
     "NOMINA",
     "NOMO",
     "NOOT",
@@ -5737,7 +5735,6 @@
     "XMN",
     "XMP",
     "XMPWR",
-    "XMR",
     "XMRK",
     "XMRNA",
     "XMRVL",
@@ -5848,6 +5845,7 @@
     "XTAG",
     "XTEAM",
     "XTEM",
+    "XTEN",
     "XTER",
     "XTLT",
     "XTMF",
@@ -5940,6 +5938,7 @@
     "ZYLO",
     "ZYRA",
     "哈基米",
+    "奶蛙",
     "小股东",
     "币安人生",
     "我踏马来了",
