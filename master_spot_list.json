@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-01T02:00:49.667110+00:00",
+  "generated_at": "2026-12-02T03:00:51.050324+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1250,
       "perp_markets": 558,
-      "total_markets": 4617
+      "total_markets": 4553
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1569,
-      "perp_markets": 1179,
+      "spot_markets": 1566,
+      "perp_markets": 1182,
       "total_markets": 2808
     },
     "gate": {
       "status": "success",
       "spot_markets": 2135,
       "perp_markets": 1043,
-      "total_markets": 6474
+      "total_markets": 6464
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3647,
+      "spot_markets": 3648,
       "perp_markets": 959,
-      "total_markets": 4613
+      "total_markets": 4616
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 969,
+      "spot_markets": 972,
       "perp_markets": 729,
-      "total_markets": 1699
+      "total_markets": 1702
     },
     "kucoinfutures": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 598,
-      "perp_markets": 1218,
-      "total_markets": 3673
+      "spot_markets": 599,
+      "perp_markets": 1219,
+      "total_markets": 3675
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-01T02:00:48.915178+00:00"
+    "generated_at": "2026-12-02T03:00:50.526205+00:00"
   },
-  "total_unique_spot_base_symbols": 5857,
+  "total_unique_spot_base_symbols": 5858,
   "symbols": [
     "0G",
     "1000BONK",
@@ -767,7 +767,6 @@
     "DMTR",
     "DN",
     "DNA",
-    "DNX",
     "DODO",
     "DOG",
     "DOGE",
@@ -1005,7 +1004,6 @@
     "GLMR",
     "GLWG",
     "GLWON",
-    "GME",
     "GMEE",
     "GMEON",
     "GMMT",
@@ -1518,6 +1516,7 @@
     "MUU3L",
     "MUU3S",
     "MUUG",
+    "MUX",
     "MVL",
     "MVLLG",
     "MVRK",
@@ -1892,7 +1891,6 @@
     "RAAMI",
     "RAAOI",
     "RAAON",
-    "RAAOX",
     "RAAPD",
     "RAAPL",
     "RAAPU",
@@ -2061,6 +2059,8 @@
     "RANIP",
     "RANRO",
     "RANT",
+    "RANTD",
+    "RANTO",
     "RAON",
     "RAORT",
     "RAOS",
@@ -2104,6 +2104,7 @@
     "RARQQ",
     "RARQT",
     "RARR",
+    "RARTY",
     "RARW",
     "RARWR",
     "RARX",
@@ -2122,7 +2123,6 @@
     "RASST",
     "RASTH",
     "RASTS",
-    "RASTX",
     "RASX",
     "RATAT",
     "RATEC",
@@ -5098,6 +5098,7 @@
     "SEI",
     "SEI3L",
     "SEI3S",
+    "SELF",
     "SENSO",
     "SENT",
     "SENT3L",
@@ -5175,6 +5176,7 @@
     "SNDKB",
     "SNDKG",
     "SNDKON",
+    "SNDKX",
     "SNEK",
     "SNFT1",
     "SNOWON",
@@ -5348,7 +5350,6 @@
     "TIA3L",
     "TIA3S",
     "TIBBIR",
-    "TICS",
     "TINA",
     "TITN",
     "TKO",
