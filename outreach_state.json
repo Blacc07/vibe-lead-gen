@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:03:01.952251+00:00",
+  "generated_at": "2026-12-02T02:00:51.598545+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -938,14 +938,21 @@
       "outreach_message": "Hey cyphercatstonk — curious, does CypherCat have plans for a perp market for $CYPHERCAT? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
       "outreach_assigned_at": "2026-12-01T22:03:01.952230+00:00",
       "outreach_status": "assigned"
+    },
+    "giveback": {
+      "outreach_template_id": "VIBE_DM_03",
+      "outreach_angle": "momentum",
+      "outreach_message": "Hey gbackcoin — noticed GIVEBACK is showing about $90,747 in 24h DEX volume and $149,876 in pool liquidity. Thought it could be a good time to explore a perp market for $GBACK with Vibe Trading. Open to a quick chat?",
+      "outreach_assigned_at": "2026-12-02T02:00:51.598525+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_03",
     "VIBE_DM_07",
     "VIBE_DM_02",
     "VIBE_DM_06",
     "VIBE_DM_01",
-    "VIBE_DM_07"
+    "VIBE_DM_07",
+    "VIBE_DM_03"
   ]
 }
