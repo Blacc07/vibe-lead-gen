@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:00:53.920958+00:00",
+  "generated_at": "2026-12-03T08:00:54.186958+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -966,14 +966,21 @@
       "outreach_message": "Hey qu_stream — $QST doesn't appear to have a perp market on the venues we checked. Vibe Trading helps projects explore launching one. Is this something your team has looked into?",
       "outreach_assigned_at": "2026-12-03T07:00:53.920931+00:00",
       "outreach_status": "assigned"
+    },
+    "1001-token": {
+      "outreach_template_id": "VIBE_DM_06",
+      "outreach_angle": "ultra_short",
+      "outreach_message": "Hey 1001dream_ok — quick one: would a perp market for $1001 be relevant to 1001? I'm with Vibe Trading. Happy to share more if it's on your radar.",
+      "outreach_assigned_at": "2026-12-03T08:00:54.186942+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_01",
     "VIBE_DM_07",
     "VIBE_DM_03",
     "VIBE_DM_07",
     "VIBE_DM_07",
-    "VIBE_DM_02"
+    "VIBE_DM_02",
+    "VIBE_DM_06"
   ]
 }
