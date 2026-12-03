@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:01:00.760819+00:00",
+  "generated_at": "2026-12-03T16:01:08.769993+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -987,14 +987,28 @@
       "outreach_message": "Hey antseed — quick one: would a perp market for $ANTS be relevant to AntSeed? I'm with Vibe Trading. Happy to share more if it's on your radar.",
       "outreach_assigned_at": "2026-12-03T15:01:00.760801+00:00",
       "outreach_status": "assigned"
+    },
+    "anoncoin-2": {
+      "outreach_template_id": "VIBE_DM_03",
+      "outreach_angle": "momentum",
+      "outreach_message": "Hey anoncoin_ — noticed Anoncoin is showing about $161,663 in 24h DEX volume and $82,940 in pool liquidity. Thought it could be a good time to explore a perp market for $ANONCOIN with Vibe Trading. Open to a quick chat?",
+      "outreach_assigned_at": "2026-12-03T16:01:06.326301+00:00",
+      "outreach_status": "assigned"
+    },
+    "xmas-inu": {
+      "outreach_template_id": "VIBE_DM_06",
+      "outreach_angle": "ultra_short",
+      "outreach_message": "Hey xmasinu_ — quick one: would a perp market for $XMAS be relevant to xmas inu? I'm with Vibe Trading. Happy to share more if it's on your radar.",
+      "outreach_assigned_at": "2026-12-03T16:01:08.769972+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_07",
-    "VIBE_DM_07",
     "VIBE_DM_02",
     "VIBE_DM_06",
     "VIBE_DM_01",
+    "VIBE_DM_06",
+    "VIBE_DM_03",
     "VIBE_DM_06"
   ]
 }
