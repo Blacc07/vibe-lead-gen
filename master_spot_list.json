@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-02T03:00:51.050324+00:00",
+  "generated_at": "2026-12-03T04:00:57.939985+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1250,
+      "spot_markets": 1252,
       "perp_markets": 558,
-      "total_markets": 4553
+      "total_markets": 4552
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1566,
-      "perp_markets": 1182,
-      "total_markets": 2808
+      "spot_markets": 1565,
+      "perp_markets": 1186,
+      "total_markets": 2811
     },
     "gate": {
       "status": "success",
       "spot_markets": 2135,
-      "perp_markets": 1043,
-      "total_markets": 6464
+      "perp_markets": 1050,
+      "total_markets": 6275
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3648,
+      "spot_markets": 3650,
       "perp_markets": 959,
       "total_markets": 4616
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 972,
-      "perp_markets": 729,
-      "total_markets": 1702
+      "spot_markets": 974,
+      "perp_markets": 734,
+      "total_markets": 1710
     },
     "kucoinfutures": {
       "status": "success",
       "spot_markets": 0,
-      "perp_markets": 729,
-      "total_markets": 730
+      "perp_markets": 734,
+      "total_markets": 735
     },
     "phemex": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 599,
-      "perp_markets": 1219,
-      "total_markets": 3675
+      "spot_markets": 593,
+      "perp_markets": 1217,
+      "total_markets": 3673
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-02T03:00:50.526205+00:00"
+    "generated_at": "2026-12-03T04:00:57.423650+00:00"
   },
-  "total_unique_spot_base_symbols": 5858,
+  "total_unique_spot_base_symbols": 5859,
   "symbols": [
     "0G",
     "1000BONK",
@@ -1219,7 +1219,6 @@
     "KAITO3L",
     "KAITO3S",
     "KAMIRAI",
-    "KAN",
     "KAS",
     "KAS3L",
     "KAS3S",
@@ -1891,6 +1890,7 @@
     "RAAMI",
     "RAAOI",
     "RAAON",
+    "RAAOX",
     "RAAPD",
     "RAAPL",
     "RAAPU",
@@ -2123,6 +2123,7 @@
     "RASST",
     "RASTH",
     "RASTS",
+    "RASTX",
     "RASX",
     "RATAT",
     "RATEC",
@@ -2145,6 +2146,7 @@
     "RAUPH",
     "RAUR",
     "RAURA",
+    "RAURE",
     "RAVA",
     "RAVAH",
     "RAVAL",
@@ -4594,7 +4596,6 @@
     "RTDY",
     "RTE",
     "RTEAM",
-    "RTECH",
     "RTECK",
     "RTECL",
     "RTEL",
