@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-03T04:00:57.939985+00:00",
+  "generated_at": "2026-12-04T05:00:58.306956+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1252,
+      "spot_markets": 1255,
       "perp_markets": 558,
-      "total_markets": 4552
+      "total_markets": 4800
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1565,
-      "perp_markets": 1186,
-      "total_markets": 2811
+      "spot_markets": 1552,
+      "perp_markets": 1191,
+      "total_markets": 2802
     },
     "gate": {
       "status": "success",
       "spot_markets": 2135,
-      "perp_markets": 1050,
-      "total_markets": 6275
+      "perp_markets": 1039,
+      "total_markets": 6846
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3650,
-      "perp_markets": 959,
-      "total_markets": 4616
+      "spot_markets": 3649,
+      "perp_markets": 971,
+      "total_markets": 4627
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 974,
+      "spot_markets": 975,
       "perp_markets": 734,
       "total_markets": 1710
     },
@@ -46,8 +46,8 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 593,
-      "perp_markets": 1217,
+      "spot_markets": 592,
+      "perp_markets": 1216,
       "total_markets": 3673
     },
     "hyperliquid": {
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-03T04:00:57.423650+00:00"
+    "generated_at": "2026-12-04T05:00:57.463487+00:00"
   },
-  "total_unique_spot_base_symbols": 5859,
+  "total_unique_spot_base_symbols": 5857,
   "symbols": [
     "0G",
     "1000BONK",
@@ -990,7 +990,6 @@
     "GF",
     "GFI",
     "GFSON",
-    "GGBR",
     "GHO",
     "GHST",
     "GHUB",
@@ -1275,7 +1274,6 @@
     "LAB3S",
     "LABUBU",
     "LADYS",
-    "LAIKAL2",
     "LAIR",
     "LAPTOP",
     "LAT",
