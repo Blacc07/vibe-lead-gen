@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:01:08.769993+00:00",
+  "generated_at": "2026-12-04T08:00:52.914845+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1001,14 +1001,21 @@
       "outreach_message": "Hey xmasinu_ — quick one: would a perp market for $XMAS be relevant to xmas inu? I'm with Vibe Trading. Happy to share more if it's on your radar.",
       "outreach_assigned_at": "2026-12-03T16:01:08.769972+00:00",
       "outreach_status": "assigned"
+    },
+    "propy": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey PropyInc — curious, does Propy have plans for a perp market for $PRO? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-12-04T08:00:52.914819+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_02",
     "VIBE_DM_06",
     "VIBE_DM_01",
     "VIBE_DM_06",
     "VIBE_DM_03",
-    "VIBE_DM_06"
+    "VIBE_DM_06",
+    "VIBE_DM_07"
   ]
 }
