@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:03:33.472253+00:00",
+  "generated_at": "2026-12-05T13:02:57.365069+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1022,14 +1022,21 @@
       "outreach_message": "Hey xdogenetwork — noticed Xdoge is showing about $28,488 in 24h DEX volume and $310,811 in pool liquidity. Thought it could be a good time to explore a perp market for $XDOGE with Vibe Trading. Open to a quick chat?",
       "outreach_assigned_at": "2026-12-05T01:03:33.472231+00:00",
       "outreach_status": "assigned"
+    },
+    "vai": {
+      "outreach_template_id": "VIBE_DM_01",
+      "outreach_angle": "perp_opportunity",
+      "outreach_message": "Hey VenusProtocol — has Vai considered a perp market for $VAI? I'm with Vibe Trading, where projects can bring their tokens to perpetual markets. Thought it could be worth exploring for you guys.",
+      "outreach_assigned_at": "2026-12-05T13:02:57.365049+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_06",
     "VIBE_DM_03",
     "VIBE_DM_06",
     "VIBE_DM_07",
     "VIBE_DM_02",
-    "VIBE_DM_03"
+    "VIBE_DM_03",
+    "VIBE_DM_01"
   ]
 }
