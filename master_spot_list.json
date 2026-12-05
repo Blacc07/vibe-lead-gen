@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-04T05:00:58.306956+00:00",
+  "generated_at": "2026-12-05T06:01:04.076783+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1255,
-      "perp_markets": 558,
-      "total_markets": 4800
+      "spot_markets": 1258,
+      "perp_markets": 559,
+      "total_markets": 4944
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1552,
-      "perp_markets": 1191,
-      "total_markets": 2802
+      "spot_markets": 1553,
+      "perp_markets": 1183,
+      "total_markets": 2795
     },
     "gate": {
       "status": "success",
       "spot_markets": 2135,
       "perp_markets": 1039,
-      "total_markets": 6846
+      "total_markets": 7366
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3649,
+      "spot_markets": 3648,
       "perp_markets": 971,
-      "total_markets": 4627
+      "total_markets": 4626
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 975,
+      "spot_markets": 974,
       "perp_markets": 734,
       "total_markets": 1710
     },
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 592,
-      "perp_markets": 1216,
-      "total_markets": 3673
+      "spot_markets": 593,
+      "perp_markets": 1215,
+      "total_markets": 3671
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,7 +85,7 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-04T05:00:57.463487+00:00"
+    "generated_at": "2026-12-05T06:01:00.214748+00:00"
   },
   "total_unique_spot_base_symbols": 5857,
   "symbols": [
@@ -1784,6 +1784,7 @@
     "PNUT",
     "PNUT3L",
     "PNUT3S",
+    "POIS",
     "POKT",
     "POL",
     "POL3L",
@@ -4381,7 +4382,6 @@
     "RSIND",
     "RSIRI",
     "RSITE",
-    "RSITM",
     "RSJM",
     "RSKDD",
     "RSKE",
