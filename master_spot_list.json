@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-05T06:01:04.076783+00:00",
+  "generated_at": "2026-12-06T07:00:59.082423+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1258,
       "perp_markets": 559,
-      "total_markets": 4944
+      "total_markets": 5258
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1553,
-      "perp_markets": 1183,
-      "total_markets": 2795
+      "spot_markets": 1551,
+      "perp_markets": 1174,
+      "total_markets": 2784
     },
     "gate": {
       "status": "success",
       "spot_markets": 2135,
       "perp_markets": 1039,
-      "total_markets": 7366
+      "total_markets": 7256
     },
     "bitget": {
       "status": "success",
@@ -28,7 +28,7 @@
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 974,
+      "spot_markets": 975,
       "perp_markets": 734,
       "total_markets": 1710
     },
@@ -46,7 +46,7 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 593,
+      "spot_markets": 591,
       "perp_markets": 1215,
       "total_markets": 3671
     },
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-05T06:01:00.214748+00:00"
+    "generated_at": "2026-12-06T07:00:58.316052+00:00"
   },
-  "total_unique_spot_base_symbols": 5857,
+  "total_unique_spot_base_symbols": 5854,
   "symbols": [
     "0G",
     "1000BONK",
@@ -1824,7 +1824,6 @@
     "PROSFINANCE",
     "PROSPER",
     "PROVE",
-    "PRSM",
     "PSG",
     "PSI",
     "PT",
@@ -3387,7 +3386,6 @@
     "RIYR",
     "RIYW",
     "RIZ",
-    "RIZE",
     "RJ",
     "RJAAA",
     "RJAN",
@@ -5116,7 +5114,6 @@
     "SHIB5S",
     "SHIRO",
     "SHM",
-    "SHOPINX",
     "SHOPON",
     "SHPING",
     "SHR",
