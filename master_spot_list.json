@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-06T07:00:59.082423+00:00",
+  "generated_at": "2026-12-07T08:00:54.550675+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1258,
       "perp_markets": 559,
-      "total_markets": 5258
+      "total_markets": 4808
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1551,
+      "spot_markets": 1550,
       "perp_markets": 1174,
-      "total_markets": 2784
+      "total_markets": 2783
     },
     "gate": {
       "status": "success",
       "spot_markets": 2135,
       "perp_markets": 1039,
-      "total_markets": 7256
+      "total_markets": 6974
     },
     "bitget": {
       "status": "success",
@@ -29,14 +29,14 @@
     "kucoin": {
       "status": "success",
       "spot_markets": 975,
-      "perp_markets": 734,
-      "total_markets": 1710
+      "perp_markets": 733,
+      "total_markets": 1709
     },
     "kucoinfutures": {
       "status": "success",
       "spot_markets": 0,
-      "perp_markets": 734,
-      "total_markets": 735
+      "perp_markets": 733,
+      "total_markets": 734
     },
     "phemex": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 591,
-      "perp_markets": 1215,
-      "total_markets": 3671
+      "spot_markets": 593,
+      "perp_markets": 1212,
+      "total_markets": 3667
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,7 +85,7 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-06T07:00:58.316052+00:00"
+    "generated_at": "2026-12-07T08:00:53.877373+00:00"
   },
   "total_unique_spot_base_symbols": 5854,
   "symbols": [
@@ -950,7 +950,6 @@
     "FUEL",
     "FUN",
     "FUNTOKEN",
-    "FUSD",
     "FUSE",
     "FUTUON",
     "FWOG",
@@ -5114,6 +5113,7 @@
     "SHIB5S",
     "SHIRO",
     "SHM",
+    "SHOPINX",
     "SHOPON",
     "SHPING",
     "SHR",
