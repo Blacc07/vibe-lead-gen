@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:00:48.971316+00:00",
+  "generated_at": "2026-12-08T17:00:53.694721+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1064,14 +1064,21 @@
       "outreach_message": "Hey cfrs_flap — quick one: would a perp market for $财富人生 be relevant to 财富人生? I'm with Vibe Trading. Happy to share more if it's on your radar.",
       "outreach_assigned_at": "2026-12-08T02:00:48.971303+00:00",
       "outreach_status": "assigned"
+    },
+    "lc-shib": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey LCSHIB — curious, does LC SHIB have plans for a perp market for $LC? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-12-08T17:00:53.694703+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_01",
     "VIBE_DM_06",
     "VIBE_DM_02",
     "VIBE_DM_03",
     "VIBE_DM_07",
-    "VIBE_DM_06"
+    "VIBE_DM_06",
+    "VIBE_DM_07"
   ]
 }
