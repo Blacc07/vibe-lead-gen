@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:00:49.516485+00:00",
+  "generated_at": "2026-12-09T19:01:03.059842+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1092,14 +1092,21 @@
       "outreach_message": "Hey team — $OPCAT doesn't appear to have a perp market on the venues we checked. Vibe Trading helps projects explore launching one. Is this something your team has looked into?",
       "outreach_assigned_at": "2026-12-09T07:00:49.516467+00:00",
       "outreach_status": "assigned"
+    },
+    "au79": {
+      "outreach_template_id": "VIBE_DM_03",
+      "outreach_angle": "momentum",
+      "outreach_message": "Hey au79onsol — noticed AU79 is showing about $51,573 in 24h DEX volume and $106,608 in pool liquidity. Thought it could be a good time to explore a perp market for $AU79 with Vibe Trading. Open to a quick chat?",
+      "outreach_assigned_at": "2026-12-09T19:01:03.059826+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_07",
     "VIBE_DM_06",
     "VIBE_DM_07",
     "VIBE_DM_01",
     "VIBE_DM_07",
-    "VIBE_DM_02"
+    "VIBE_DM_02",
+    "VIBE_DM_03"
   ]
 }
