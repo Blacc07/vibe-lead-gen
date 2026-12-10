@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:00:55.676802+00:00",
+  "generated_at": "2026-12-10T18:00:54.514999+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1113,14 +1113,21 @@
       "outreach_message": "Hey AlexesNakamoto — quick one: would a perp market for $LAURA be relevant to Laura Sats? I'm with Vibe Trading. Happy to share more if it's on your radar.",
       "outreach_assigned_at": "2026-12-10T17:00:55.676784+00:00",
       "outreach_status": "assigned"
+    },
+    "defi-janus-henderson-anemoy-s-p500-fund-token": {
+      "outreach_template_id": "VIBE_DM_06",
+      "outreach_angle": "ultra_short",
+      "outreach_message": "Hey centrifuge — quick one: would a perp market for $DESPXA be relevant to DeFi S&P 500? I'm with Vibe Trading. Happy to share more if it's on your radar.",
+      "outreach_assigned_at": "2026-12-10T18:00:54.514981+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_01",
     "VIBE_DM_07",
     "VIBE_DM_02",
     "VIBE_DM_03",
     "VIBE_DM_02",
+    "VIBE_DM_06",
     "VIBE_DM_06"
   ]
 }
