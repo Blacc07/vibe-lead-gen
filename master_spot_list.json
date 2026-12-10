@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-09T10:00:53.391391+00:00",
+  "generated_at": "2026-12-10T10:29:24.812819+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1255,
-      "perp_markets": 559,
-      "total_markets": 4696
+      "spot_markets": 1257,
+      "perp_markets": 564,
+      "total_markets": 4754
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1547,
-      "perp_markets": 1180,
-      "total_markets": 2784
+      "spot_markets": 1549,
+      "perp_markets": 1184,
+      "total_markets": 2793
     },
     "gate": {
       "status": "success",
-      "spot_markets": 2114,
-      "perp_markets": 1045,
-      "total_markets": 6603
+      "spot_markets": 2117,
+      "perp_markets": 1041,
+      "total_markets": 6823
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3647,
-      "perp_markets": 979,
-      "total_markets": 4633
+      "spot_markets": 3649,
+      "perp_markets": 983,
+      "total_markets": 4639
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 964,
+      "spot_markets": 965,
       "perp_markets": 734,
       "total_markets": 1700
     },
@@ -41,7 +41,7 @@
     "phemex": {
       "status": "success",
       "spot_markets": 175,
-      "perp_markets": 149,
+      "perp_markets": 148,
       "total_markets": 2070
     },
     "bingx": {
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-09T10:00:52.488525+00:00"
+    "generated_at": "2026-12-10T10:29:23.953365+00:00"
   },
-  "total_unique_spot_base_symbols": 5829,
+  "total_unique_spot_base_symbols": 5835,
   "symbols": [
     "0G",
     "1000BONK",
@@ -318,7 +318,6 @@
     "ATR",
     "ATS",
     "AUCTION",
-    "AUDF",
     "AUDIO",
     "AUDM",
     "AUKI",
@@ -335,6 +334,8 @@
     "AVAX5L",
     "AVAX5S",
     "AVC",
+    "AVGO3L",
+    "AVGO3S",
     "AVGOG",
     "AVGOON",
     "AVGOX",
@@ -848,6 +849,7 @@
     "ETC",
     "ETC3L",
     "ETC3S",
+    "ETCHY",
     "ETH",
     "ETH3L",
     "ETH3S",
@@ -1842,6 +1844,7 @@
     "QCOM3S",
     "QCOMG",
     "QCOMON",
+    "QEPE",
     "QI",
     "QIE",
     "QKA",
@@ -2276,6 +2279,7 @@
     "RBMNR",
     "RBMRN",
     "RBMY",
+    "RBN",
     "RBNC",
     "RBND",
     "RBNDX",
@@ -2373,6 +2377,7 @@
     "RCBL",
     "RCBOE",
     "RCBRE",
+    "RCBRG",
     "RCBRL",
     "RCBRS",
     "RCBSH",
@@ -5252,6 +5257,7 @@
     "STRK3L",
     "STRK3S",
     "STRM",
+    "STRN",
     "STT",
     "STX",
     "STXON",
