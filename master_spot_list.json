@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-10T10:29:24.812819+00:00",
+  "generated_at": "2026-12-11T11:01:02.374543+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1257,
+      "spot_markets": 1253,
       "perp_markets": 564,
-      "total_markets": 4754
+      "total_markets": 4858
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1549,
-      "perp_markets": 1184,
-      "total_markets": 2793
+      "spot_markets": 1538,
+      "perp_markets": 1175,
+      "total_markets": 2771
     },
     "gate": {
       "status": "success",
-      "spot_markets": 2117,
-      "perp_markets": 1041,
-      "total_markets": 6823
+      "spot_markets": 2119,
+      "perp_markets": 1037,
+      "total_markets": 6528
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3649,
+      "spot_markets": 3645,
       "perp_markets": 983,
-      "total_markets": 4639
+      "total_markets": 4635
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 965,
+      "spot_markets": 966,
       "perp_markets": 734,
-      "total_markets": 1700
+      "total_markets": 1701
     },
     "kucoinfutures": {
       "status": "success",
@@ -41,12 +41,12 @@
     "phemex": {
       "status": "success",
       "spot_markets": 175,
-      "perp_markets": 148,
+      "perp_markets": 149,
       "total_markets": 2070
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 577,
+      "spot_markets": 579,
       "perp_markets": 1232,
       "total_markets": 3686
     },
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-10T10:29:23.953365+00:00"
+    "generated_at": "2026-12-11T11:01:01.258098+00:00"
   },
-  "total_unique_spot_base_symbols": 5835,
+  "total_unique_spot_base_symbols": 5830,
   "symbols": [
     "0G",
     "1000BONK",
@@ -218,7 +218,6 @@
     "AMD3S",
     "AMDG",
     "AMDON",
-    "AME",
     "AMGNON",
     "AMI",
     "AMP",
@@ -362,7 +361,6 @@
     "B",
     "B2",
     "B3",
-    "B3TR",
     "B3X",
     "BABA3L",
     "BABA3S",
@@ -704,7 +702,6 @@
     "CXMT3S",
     "CXT",
     "CYBER",
-    "CYBRO",
     "CYRUS",
     "CYS",
     "D2T",
@@ -799,7 +796,6 @@
     "DUCK",
     "DUREV",
     "DUSK",
-    "DUST",
     "DYDX",
     "DYDX3L",
     "DYDX3S",
@@ -1798,6 +1794,7 @@
     "PPC",
     "PRAI",
     "PRCL",
+    "PREDICT",
     "PREOPAI",
     "PRIME",
     "PRIORS",
@@ -1821,6 +1818,7 @@
     "PUMP3L",
     "PUMP3S",
     "PUMPBTC",
+    "PUNCH",
     "PUNDIAI",
     "PUNDIX",
     "PURR",
@@ -2600,7 +2598,6 @@
     "RCXT",
     "RCXW",
     "RCYD",
-    "RCYPH",
     "RCYRX",
     "RCYTK",
     "RCZR",
@@ -5490,7 +5487,6 @@
     "VIRTUAL",
     "VIRTUAL3L",
     "VIRTUAL3S",
-    "VISTA",
     "VLX",
     "VMT",
     "VOL",
@@ -5523,7 +5519,6 @@
     "WAM",
     "WAN",
     "WARD",
-    "WASTED",
     "WAVES",
     "WAXL",
     "WAXP",
