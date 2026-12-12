@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:00:53.327483+00:00",
+  "generated_at": "2026-12-12T11:00:50.685747+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1127,14 +1127,21 @@
       "outreach_message": "Hey solbullishdegen — has Bullish Degen considered a perp market for $BULLISH? I'm with Vibe Trading, where projects can bring their tokens to perpetual markets. Thought it could be worth exploring for you guys.",
       "outreach_assigned_at": "2026-12-12T03:00:53.327465+00:00",
       "outreach_status": "assigned"
+    },
+    "chomik": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey chomikonsol — curious, does chomik have plans for a perp market for $CHOMIK? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-12-12T11:00:50.685729+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_02",
     "VIBE_DM_03",
     "VIBE_DM_02",
     "VIBE_DM_06",
     "VIBE_DM_06",
-    "VIBE_DM_01"
+    "VIBE_DM_01",
+    "VIBE_DM_07"
   ]
 }
