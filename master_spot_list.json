@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-11T11:01:02.374543+00:00",
+  "generated_at": "2026-12-12T12:00:53.535054+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1253,
       "perp_markets": 564,
-      "total_markets": 4858
+      "total_markets": 5100
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1538,
-      "perp_markets": 1175,
-      "total_markets": 2771
+      "spot_markets": 1537,
+      "perp_markets": 1177,
+      "total_markets": 2772
     },
     "gate": {
       "status": "success",
       "spot_markets": 2119,
       "perp_markets": 1037,
-      "total_markets": 6528
+      "total_markets": 6512
     },
     "bitget": {
       "status": "success",
@@ -28,9 +28,9 @@
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 966,
+      "spot_markets": 965,
       "perp_markets": 734,
-      "total_markets": 1701
+      "total_markets": 1700
     },
     "kucoinfutures": {
       "status": "success",
@@ -46,7 +46,7 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 579,
+      "spot_markets": 576,
       "perp_markets": 1232,
       "total_markets": 3686
     },
@@ -85,7 +85,7 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-11T11:01:01.258098+00:00"
+    "generated_at": "2026-12-12T12:00:52.393858+00:00"
   },
   "total_unique_spot_base_symbols": 5830,
   "symbols": [
@@ -2598,6 +2598,7 @@
     "RCXT",
     "RCXW",
     "RCYD",
+    "RCYPH",
     "RCYRX",
     "RCYTK",
     "RCZR",
@@ -3136,7 +3137,6 @@
     "RHEI",
     "RHELE",
     "RHEPS",
-    "RHESAY",
     "RHESM",
     "RHFWA",
     "RHG",
