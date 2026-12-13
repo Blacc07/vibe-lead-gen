@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:00:57.514964+00:00",
+  "generated_at": "2026-12-13T22:00:47.912055+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1141,14 +1141,21 @@
       "outreach_message": "Hey team — has 人生K线 considered a perp market for $人生K线? I'm with Vibe Trading, where projects can bring their tokens to perpetual markets. Thought it could be worth exploring for you guys.",
       "outreach_assigned_at": "2026-12-12T18:00:57.514945+00:00",
       "outreach_status": "assigned"
+    },
+    "roblox-backpack-securities": {
+      "outreach_template_id": "VIBE_DM_03",
+      "outreach_angle": "momentum",
+      "outreach_message": "Hey Backpack — noticed Roblox (Backpack Securities) is showing about $222,884 in 24h DEX volume and $95,301 in pool liquidity. Thought it could be a good time to explore a perp market for $RBLX with Vibe Trading. Open to a quick chat?",
+      "outreach_assigned_at": "2026-12-13T22:00:47.912040+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_02",
     "VIBE_DM_06",
     "VIBE_DM_06",
     "VIBE_DM_01",
     "VIBE_DM_07",
-    "VIBE_DM_01"
+    "VIBE_DM_01",
+    "VIBE_DM_03"
   ]
 }
