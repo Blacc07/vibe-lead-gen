@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-12T12:00:53.535054+00:00",
+  "generated_at": "2026-12-13T13:01:02.680754+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1253,
       "perp_markets": 564,
-      "total_markets": 5100
+      "total_markets": 5044
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1537,
+      "spot_markets": 1535,
       "perp_markets": 1177,
-      "total_markets": 2772
+      "total_markets": 2770
     },
     "gate": {
       "status": "success",
       "spot_markets": 2119,
       "perp_markets": 1037,
-      "total_markets": 6512
+      "total_markets": 6536
     },
     "bitget": {
       "status": "success",
@@ -30,7 +30,7 @@
       "status": "success",
       "spot_markets": 965,
       "perp_markets": 734,
-      "total_markets": 1700
+      "total_markets": 1701
     },
     "kucoinfutures": {
       "status": "success",
@@ -46,7 +46,7 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 576,
+      "spot_markets": 575,
       "perp_markets": 1232,
       "total_markets": 3686
     },
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-12T12:00:52.393858+00:00"
+    "generated_at": "2026-12-13T13:01:01.844106+00:00"
   },
-  "total_unique_spot_base_symbols": 5830,
+  "total_unique_spot_base_symbols": 5828,
   "symbols": [
     "0G",
     "1000BONK",
@@ -1582,7 +1582,6 @@
     "NOKON",
     "NOM",
     "NOMINA",
-    "NOMO",
     "NOOT",
     "NOS",
     "NOT",
@@ -5098,7 +5097,6 @@
     "SHIB5S",
     "SHIRO",
     "SHM",
-    "SHOPINX",
     "SHOPON",
     "SHPING",
     "SHR",
