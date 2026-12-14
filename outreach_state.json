@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:23:42.719641+00:00",
+  "generated_at": "2026-12-14T19:00:50.417567+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1176,14 +1176,21 @@
       "outreach_message": "Hey moltbunker — curious, does MOLT BUNKER have plans for a perp market for $BUNKER? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
       "outreach_assigned_at": "2026-12-14T14:23:42.719624+00:00",
       "outreach_status": "assigned"
+    },
+    "xiuxian": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey team — curious, does 修仙 (XiuXian) have plans for a perp market for $修仙? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-12-14T19:00:50.417548+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_01",
     "VIBE_DM_03",
     "VIBE_DM_02",
     "VIBE_DM_07",
     "VIBE_DM_06",
+    "VIBE_DM_07",
     "VIBE_DM_07"
   ]
 }
