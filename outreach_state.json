@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:02:20.051849+00:00",
+  "generated_at": "2026-12-14T04:00:52.370340+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1155,14 +1155,21 @@
       "outreach_message": "Hey xueqiurensheng — $雪球人生 doesn't appear to have a perp market on the venues we checked. Vibe Trading helps projects explore launching one. Is this something your team has looked into?",
       "outreach_assigned_at": "2026-12-14T00:02:20.051835+00:00",
       "outreach_status": "assigned"
+    },
+    "loulou": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey Loulou_thepug — curious, does LOULOU have plans for a perp market for $LOULOU? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-12-14T04:00:52.370321+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_06",
     "VIBE_DM_01",
     "VIBE_DM_07",
     "VIBE_DM_01",
     "VIBE_DM_03",
-    "VIBE_DM_02"
+    "VIBE_DM_02",
+    "VIBE_DM_07"
   ]
 }
