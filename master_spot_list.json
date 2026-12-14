@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-13T13:01:02.680754+00:00",
+  "generated_at": "2026-12-14T14:01:03.709409+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1253,
-      "perp_markets": 564,
-      "total_markets": 5044
+      "spot_markets": 1249,
+      "perp_markets": 567,
+      "total_markets": 4965
     },
     "mexc": {
       "status": "success",
       "spot_markets": 1535,
-      "perp_markets": 1177,
-      "total_markets": 2770
+      "perp_markets": 1179,
+      "total_markets": 2772
     },
     "gate": {
       "status": "success",
       "spot_markets": 2119,
       "perp_markets": 1037,
-      "total_markets": 6536
+      "total_markets": 6482
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3645,
-      "perp_markets": 983,
-      "total_markets": 4635
+      "spot_markets": 3644,
+      "perp_markets": 982,
+      "total_markets": 4633
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 965,
-      "perp_markets": 734,
-      "total_markets": 1701
+      "spot_markets": 966,
+      "perp_markets": 732,
+      "total_markets": 1699
     },
     "kucoinfutures": {
       "status": "success",
       "spot_markets": 0,
-      "perp_markets": 734,
-      "total_markets": 735
+      "perp_markets": 732,
+      "total_markets": 733
     },
     "phemex": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 575,
-      "perp_markets": 1232,
-      "total_markets": 3686
+      "spot_markets": 577,
+      "perp_markets": 1233,
+      "total_markets": 3701
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-13T13:01:01.844106+00:00"
+    "generated_at": "2026-12-14T14:01:00.019681+00:00"
   },
-  "total_unique_spot_base_symbols": 5828,
+  "total_unique_spot_base_symbols": 5829,
   "symbols": [
     "0G",
     "1000BONK",
@@ -163,6 +163,7 @@
     "AERO",
     "AEVO",
     "AFC",
+    "AGENC",
     "AGGON",
     "AGI",
     "AGLD",
@@ -1728,6 +1729,7 @@
     "PGPT",
     "PGX",
     "PHA",
+    "PHELIX",
     "PHNIX",
     "PI",
     "PIEVERSE",
@@ -3902,7 +3904,6 @@
     "ROFRM",
     "ROGC",
     "ROGE",
-    "ROGN",
     "ROGS",
     "ROHI",
     "ROI",
@@ -5097,6 +5098,7 @@
     "SHIB5S",
     "SHIRO",
     "SHM",
+    "SHOPINX",
     "SHOPON",
     "SHPING",
     "SHR",
@@ -5869,7 +5871,6 @@
     "YOM",
     "ZAI",
     "ZAMA",
-    "ZANO",
     "ZBCN",
     "ZBT",
     "ZCAT",
