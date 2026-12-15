@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-14T14:01:03.709409+00:00",
+  "generated_at": "2026-12-15T15:00:52.908574+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1249,
       "perp_markets": 567,
-      "total_markets": 4965
+      "total_markets": 4987
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1535,
-      "perp_markets": 1179,
-      "total_markets": 2772
+      "spot_markets": 1517,
+      "perp_markets": 1181,
+      "total_markets": 2756
     },
     "gate": {
       "status": "success",
-      "spot_markets": 2119,
-      "perp_markets": 1037,
-      "total_markets": 6482
+      "spot_markets": 2120,
+      "perp_markets": 1036,
+      "total_markets": 6560
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3644,
+      "spot_markets": 3646,
       "perp_markets": 982,
-      "total_markets": 4633
+      "total_markets": 4634
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 966,
+      "spot_markets": 967,
       "perp_markets": 732,
-      "total_markets": 1699
+      "total_markets": 1700
     },
     "kucoinfutures": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 577,
-      "perp_markets": 1233,
-      "total_markets": 3701
+      "spot_markets": 562,
+      "perp_markets": 1243,
+      "total_markets": 3697
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-14T14:01:00.019681+00:00"
+    "generated_at": "2026-12-15T15:00:52.100748+00:00"
   },
-  "total_unique_spot_base_symbols": 5829,
+  "total_unique_spot_base_symbols": 5830,
   "symbols": [
     "0G",
     "1000BONK",
@@ -274,7 +274,6 @@
     "ARC",
     "ARC3L",
     "ARC3S",
-    "ARCAI",
     "ARCH",
     "ARCS",
     "ARCSOL",
@@ -499,6 +498,7 @@
     "BRN",
     "BROCCOLI",
     "BROCCOLIF3B",
+    "BROK",
     "BSB",
     "BST",
     "BSV",
@@ -785,7 +785,6 @@
     "DPR",
     "DRAM3L",
     "DRAM3S",
-    "DRAMB",
     "DRAMG",
     "DRAMON",
     "DRESS",
@@ -973,6 +972,7 @@
     "GEC",
     "GEG",
     "GEMS",
+    "GEN",
     "GENIUS",
     "GENIUS3L",
     "GENIUS3S",
@@ -1090,6 +1090,7 @@
     "HNB",
     "HNT",
     "HOD",
+    "HODL",
     "HOLD",
     "HOLDSTATION",
     "HOLO",
@@ -1516,6 +1517,7 @@
     "MYST",
     "MYX",
     "NAKA",
+    "NANA",
     "NANO",
     "NAORIS",
     "NAP",
@@ -3138,6 +3140,7 @@
     "RHEI",
     "RHELE",
     "RHEPS",
+    "RHESAY",
     "RHESM",
     "RHFWA",
     "RHG",
@@ -5474,7 +5477,6 @@
     "VELO",
     "VELVET",
     "VEMP",
-    "VEREM",
     "VERITY",
     "VERONA",
     "VERT",
@@ -5839,7 +5841,6 @@
     "XUNH",
     "XURNM",
     "XUSAR",
-    "XUSD",
     "XUSO",
     "XUVXY",
     "XV",
