@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-15T15:00:52.908574+00:00",
+  "generated_at": "2026-12-16T15:01:16.934616+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1249,
-      "perp_markets": 567,
-      "total_markets": 4987
+      "perp_markets": 571,
+      "total_markets": 4978
     },
     "mexc": {
       "status": "success",
       "spot_markets": 1517,
-      "perp_markets": 1181,
-      "total_markets": 2756
+      "perp_markets": 1185,
+      "total_markets": 2760
     },
     "gate": {
       "status": "success",
-      "spot_markets": 2120,
-      "perp_markets": 1036,
-      "total_markets": 6560
+      "spot_markets": 2117,
+      "perp_markets": 1033,
+      "total_markets": 6277
     },
     "bitget": {
       "status": "success",
       "spot_markets": 3646,
-      "perp_markets": 982,
-      "total_markets": 4634
+      "perp_markets": 979,
+      "total_markets": 4631
     },
     "kucoin": {
       "status": "success",
       "spot_markets": 967,
-      "perp_markets": 732,
-      "total_markets": 1700
+      "perp_markets": 736,
+      "total_markets": 1704
     },
     "kucoinfutures": {
       "status": "success",
       "spot_markets": 0,
-      "perp_markets": 732,
-      "total_markets": 733
+      "perp_markets": 736,
+      "total_markets": 737
     },
     "phemex": {
       "status": "success",
@@ -47,8 +47,8 @@
     "bingx": {
       "status": "success",
       "spot_markets": 562,
-      "perp_markets": 1243,
-      "total_markets": 3697
+      "perp_markets": 1242,
+      "total_markets": 3694
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-15T15:00:52.100748+00:00"
+    "generated_at": "2026-12-16T15:01:16.518853+00:00"
   },
-  "total_unique_spot_base_symbols": 5830,
+  "total_unique_spot_base_symbols": 5828,
   "symbols": [
     "0G",
     "1000BONK",
@@ -1769,8 +1769,6 @@
     "PNIC",
     "PNT",
     "PNUT",
-    "PNUT3L",
-    "PNUT3S",
     "POIS",
     "POKT",
     "POL",
