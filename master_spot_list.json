@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-16T15:01:16.934616+00:00",
+  "generated_at": "2026-12-17T16:01:19.710713+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1249,
+      "spot_markets": 1252,
       "perp_markets": 571,
-      "total_markets": 4978
+      "total_markets": 5042
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1517,
+      "spot_markets": 1499,
       "perp_markets": 1185,
-      "total_markets": 2760
+      "total_markets": 2742
     },
     "gate": {
       "status": "success",
       "spot_markets": 2117,
       "perp_markets": 1033,
-      "total_markets": 6277
+      "total_markets": 6687
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3646,
+      "spot_markets": 3651,
       "perp_markets": 979,
-      "total_markets": 4631
+      "total_markets": 4636
     },
     "kucoin": {
       "status": "success",
       "spot_markets": 967,
-      "perp_markets": 736,
-      "total_markets": 1704
+      "perp_markets": 734,
+      "total_markets": 1703
     },
     "kucoinfutures": {
       "status": "success",
       "spot_markets": 0,
-      "perp_markets": 736,
-      "total_markets": 737
+      "perp_markets": 734,
+      "total_markets": 736
     },
     "phemex": {
       "status": "success",
       "spot_markets": 175,
-      "perp_markets": 149,
-      "total_markets": 2070
+      "perp_markets": 151,
+      "total_markets": 2071
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 562,
-      "perp_markets": 1242,
-      "total_markets": 3694
+      "spot_markets": 563,
+      "perp_markets": 1241,
+      "total_markets": 3693
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-16T15:01:16.518853+00:00"
+    "generated_at": "2026-12-17T16:01:06.429686+00:00"
   },
-  "total_unique_spot_base_symbols": 5828,
+  "total_unique_spot_base_symbols": 5831,
   "symbols": [
     "0G",
     "1000BONK",
@@ -611,7 +611,6 @@
     "CLEAR",
     "CLND",
     "CLO",
-    "CLONE",
     "CLORE",
     "CLOUD",
     "CMC20",
@@ -945,7 +944,6 @@
     "FUNTOKEN",
     "FUSE",
     "FUTUON",
-    "FWOG",
     "FWT",
     "FXNW",
     "FYN",
@@ -1618,12 +1616,10 @@
     "OBT",
     "OCTA",
     "OFC",
-    "OFT",
     "OG",
     "OGN",
     "OGPU",
     "OGY",
-    "OHO",
     "OIL(USOON)",
     "OKB",
     "OKB3L",
@@ -1633,7 +1629,6 @@
     "OKSOL",
     "OL",
     "OLAS",
-    "OMG",
     "OMI",
     "ON",
     "ONDO",
@@ -1742,6 +1737,7 @@
     "PIN",
     "PINE",
     "PINGO",
+    "PINO",
     "PIPE",
     "PIPEDOG",
     "PIPPIN",
@@ -1844,6 +1840,7 @@
     "QCOMG",
     "QCOMON",
     "QEPE",
+    "QFI",
     "QI",
     "QIE",
     "QKA",
@@ -2326,6 +2323,7 @@
     "RBTSG",
     "RBTU",
     "RBUD",
+    "RBUG",
     "RBULL",
     "RBULZ",
     "RBURL",
@@ -3112,6 +3110,7 @@
     "RGXYYY",
     "RGYRE",
     "RH",
+    "RHACK",
     "RHAL",
     "RHALO",
     "RHAPN",
@@ -3260,6 +3259,7 @@
     "RIGIC",
     "RIGSB",
     "RIGV",
+    "RIHAK",
     "RIHG",
     "RIHS",
     "RIIPR",
@@ -3288,7 +3288,6 @@
     "RING",
     "RINGM",
     "RINGR",
-    "RINGS",
     "RINIO",
     "RINMD",
     "RINN",
@@ -4155,6 +4154,7 @@
     "RQQQM",
     "RQS",
     "RQSR",
+    "RQTUM",
     "RQTWO",
     "RQUAL",
     "RQUBT",
@@ -4399,6 +4399,7 @@
     "RSMC",
     "RSMCAY",
     "RSMCI",
+    "RSMDS",
     "RSMG",
     "RSMH",
     "RSMMT",
@@ -5530,7 +5531,6 @@
     "WDCG",
     "WDCON",
     "WEETH",
-    "WELF",
     "WELL",
     "WELL3",
     "WEMIX",
@@ -5616,6 +5616,7 @@
     "XBB",
     "XBE",
     "XBIDU",
+    "XBILI",
     "XBMNR",
     "XBOT",
     "XBRKB",
@@ -5634,6 +5635,7 @@
     "XCRCL",
     "XCRDO",
     "XCRM",
+    "XCRML",
     "XCRWD",
     "XCRWV",
     "XCSCO",
@@ -5693,6 +5695,7 @@
     "XKO",
     "XKORU",
     "XKSTR",
+    "XKUAISHOU",
     "XL1",
     "XLITE",
     "XLLY",
