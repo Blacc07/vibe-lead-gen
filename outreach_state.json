@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:00:50.380435+00:00",
+  "generated_at": "2026-12-18T18:00:55.431434+00:00",
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1239,14 +1239,21 @@
       "outreach_message": "Hey TryNoahAI — quick one: would a perp market for $NOAH be relevant to TryNoah.ai? I'm with Vibe Trading. Happy to share more if it's on your radar.",
       "outreach_assigned_at": "2026-12-18T08:00:50.380415+00:00",
       "outreach_status": "assigned"
+    },
+    "perpspad": {
+      "outreach_template_id": "VIBE_DM_03",
+      "outreach_angle": "momentum",
+      "outreach_message": "Hey perpspadfun — noticed perpspad is showing about $53,886 in 24h DEX volume and $63,517 in pool liquidity. Thought it could be a good time to explore a perp market for $PERPSPAD with Vibe Trading. Open to a quick chat?",
+      "outreach_assigned_at": "2026-12-18T18:00:55.431416+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_02",
     "VIBE_DM_01",
     "VIBE_DM_06",
     "VIBE_DM_01",
     "VIBE_DM_07",
-    "VIBE_DM_06"
+    "VIBE_DM_06",
+    "VIBE_DM_03"
   ]
 }
