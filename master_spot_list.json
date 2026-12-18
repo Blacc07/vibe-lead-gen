@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-17T16:01:19.710713+00:00",
+  "generated_at": "2026-12-18T16:20:38.270923+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1252,
+      "spot_markets": 1256,
       "perp_markets": 571,
-      "total_markets": 5042
+      "total_markets": 4942
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1499,
-      "perp_markets": 1185,
-      "total_markets": 2742
+      "spot_markets": 1494,
+      "perp_markets": 1186,
+      "total_markets": 2738
     },
     "gate": {
       "status": "success",
       "spot_markets": 2117,
-      "perp_markets": 1033,
-      "total_markets": 6687
+      "perp_markets": 1037,
+      "total_markets": 6335
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3651,
-      "perp_markets": 979,
-      "total_markets": 4636
+      "spot_markets": 3648,
+      "perp_markets": 978,
+      "total_markets": 4632
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 967,
+      "spot_markets": 968,
       "perp_markets": 734,
-      "total_markets": 1703
+      "total_markets": 1704
     },
     "kucoinfutures": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 563,
-      "perp_markets": 1241,
-      "total_markets": 3693
+      "spot_markets": 562,
+      "perp_markets": 1236,
+      "total_markets": 3685
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-17T16:01:06.429686+00:00"
+    "generated_at": "2026-12-18T16:20:37.922122+00:00"
   },
-  "total_unique_spot_base_symbols": 5831,
+  "total_unique_spot_base_symbols": 5829,
   "symbols": [
     "0G",
     "1000BONK",
@@ -929,7 +929,6 @@
     "FOREX",
     "FORM",
     "FORT",
-    "FORU",
     "FOURCOIN",
     "FOXSY",
     "FOXY",
@@ -982,7 +981,6 @@
     "GFSON",
     "GHO",
     "GHST",
-    "GHUB",
     "GHX",
     "GIGA",
     "GIGGLE",
@@ -1180,7 +1178,6 @@
     "JASMY",
     "JCT",
     "JDON",
-    "JEANPHIL",
     "JELLYJELLY",
     "JFI",
     "JGGL",
@@ -1794,7 +1791,6 @@
     "PREDICT",
     "PREOPAI",
     "PRIME",
-    "PRIORS",
     "PRL",
     "PRO",
     "PROM",
@@ -2046,7 +2042,6 @@
     "RAORT",
     "RAOS",
     "RAOSL",
-    "RAP",
     "RAPA",
     "RAPAM",
     "RAPC",
@@ -5307,7 +5302,6 @@
     "TAO3S",
     "TAP",
     "TAPPROTOCOL",
-    "TARA",
     "TATSU",
     "TBC",
     "TBK",
@@ -5649,6 +5643,8 @@
     "XDC",
     "XDDOG",
     "XDELL",
+    "XDIS",
+    "XDJT",
     "XDKNG",
     "XDP",
     "XDRAM",
@@ -5682,6 +5678,7 @@
     "XHUT",
     "XIBKR",
     "XIBM",
+    "XILMN",
     "XINFQ",
     "XINTC",
     "XINTW",
@@ -5707,6 +5704,7 @@
     "XLYTE",
     "XMARA",
     "XMCD",
+    "XMEITUAN",
     "XMETA",
     "XMINIMAX",
     "XMN",
