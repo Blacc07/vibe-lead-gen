@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "generated_at": "2026-12-19T08:00:42.836551+00:00",
+=======
+  "generated_at": "2026-12-19T08:03:49.266423+00:00",
+>>>>>>> Stashed changes
   "assignments": {
     "launch": {
       "outreach_template_id": "VIBE_DM_06",
@@ -1251,7 +1255,11 @@
       "outreach_template_id": "VIBE_DM_02",
       "outreach_angle": "market_gap",
       "outreach_message": "Hey Super_Seeder — $SEED doesn't appear to have a perp market on the venues we checked. Vibe Trading helps projects explore launching one. Is this something your team has looked into?",
+<<<<<<< Updated upstream
       "outreach_assigned_at": "2026-12-19T08:00:42.836531+00:00",
+=======
+      "outreach_assigned_at": "2026-12-19T08:03:49.266404+00:00",
+>>>>>>> Stashed changes
       "outreach_status": "assigned"
     }
   },
