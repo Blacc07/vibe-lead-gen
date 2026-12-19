@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-18T16:20:38.270923+00:00",
+  "generated_at": "2026-12-19T17:00:57.519836+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1256,
       "perp_markets": 571,
-      "total_markets": 4942
+      "total_markets": 5160
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1494,
-      "perp_markets": 1186,
-      "total_markets": 2738
+      "spot_markets": 1491,
+      "perp_markets": 1173,
+      "total_markets": 2721
     },
     "gate": {
       "status": "success",
       "spot_markets": 2117,
       "perp_markets": 1037,
-      "total_markets": 6335
+      "total_markets": 6479
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3648,
+      "spot_markets": 3647,
       "perp_markets": 978,
       "total_markets": 4632
     },
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 562,
-      "perp_markets": 1236,
-      "total_markets": 3685
+      "spot_markets": 561,
+      "perp_markets": 1226,
+      "total_markets": 3674
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-18T16:20:37.922122+00:00"
+    "generated_at": "2026-12-19T17:00:57.011416+00:00"
   },
-  "total_unique_spot_base_symbols": 5829,
+  "total_unique_spot_base_symbols": 5826,
   "symbols": [
     "0G",
     "1000BONK",
@@ -1181,7 +1181,6 @@
     "JELLYJELLY",
     "JFI",
     "JGGL",
-    "JIMMY",
     "JITOSOL",
     "JNJG",
     "JOC",
@@ -1836,7 +1835,6 @@
     "QCOMG",
     "QCOMON",
     "QEPE",
-    "QFI",
     "QI",
     "QIE",
     "QKA",
@@ -3045,7 +3043,6 @@
     "RGLNG",
     "RGLOB",
     "RGLPI",
-    "RGLTR",
     "RGLUE",
     "RGLW",
     "RGLXY",
