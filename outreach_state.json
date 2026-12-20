@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:05:45.435160+00:00",
+  "generated_at": "2026-12-20T15:02:06.030335+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -7,9 +7,17 @@
       "outreach_message": "Hey instarbuilds — noticed Instar is showing about $3,538,817 in 24h DEX volume and $69,215 in pool liquidity. Thought it could be a good time to explore a perp market for $INSTAR with Vibe Trading. Open to a quick chat?",
       "outreach_assigned_at": "2026-12-20T14:05:45.435144+00:00",
       "outreach_status": "assigned"
+    },
+    "feels-good-man-3": {
+      "outreach_template_id": "VIBE_DM_06",
+      "outreach_angle": "ultra_short",
+      "outreach_message": "Hey FeelsGoodSF — quick one: would a perp market for $FEELSGOOD be relevant to Feels Good Man? I'm with Vibe Trading. Happy to share more if it's on your radar.",
+      "outreach_assigned_at": "2026-12-20T15:02:06.030316+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_03"
+    "VIBE_DM_03",
+    "VIBE_DM_06"
   ]
 }
