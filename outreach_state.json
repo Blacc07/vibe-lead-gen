@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:02:06.030335+00:00",
+  "generated_at": "2026-12-20T18:01:17.668298+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -14,10 +14,18 @@
       "outreach_message": "Hey FeelsGoodSF — quick one: would a perp market for $FEELSGOOD be relevant to Feels Good Man? I'm with Vibe Trading. Happy to share more if it's on your radar.",
       "outreach_assigned_at": "2026-12-20T15:02:06.030316+00:00",
       "outreach_status": "assigned"
+    },
+    "quadra": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey quadracomputer — curious, does Quadra have plans for a perp market for $QUADRA? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-12-20T18:01:17.668281+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
     "VIBE_DM_03",
-    "VIBE_DM_06"
+    "VIBE_DM_06",
+    "VIBE_DM_07"
   ]
 }

@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-19T17:00:57.519836+00:00",
+  "generated_at": "2026-12-20T18:00:59.668052+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1256,
       "perp_markets": 571,
-      "total_markets": 5160
+      "total_markets": 5044
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1491,
-      "perp_markets": 1173,
-      "total_markets": 2721
+      "spot_markets": 1489,
+      "perp_markets": 1158,
+      "total_markets": 2704
     },
     "gate": {
       "status": "success",
       "spot_markets": 2117,
       "perp_markets": 1037,
-      "total_markets": 6479
+      "total_markets": 6445
     },
     "bitget": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 561,
-      "perp_markets": 1226,
-      "total_markets": 3674
+      "spot_markets": 560,
+      "perp_markets": 1225,
+      "total_markets": 3672
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-19T17:00:57.011416+00:00"
+    "generated_at": "2026-12-20T18:00:58.977984+00:00"
   },
-  "total_unique_spot_base_symbols": 5826,
+  "total_unique_spot_base_symbols": 5825,
   "symbols": [
     "0G",
     "1000BONK",
@@ -935,7 +935,6 @@
     "FRAX",
     "FROGGIE",
     "FRONG",
-    "FRTS",
     "FTRB",
     "FTT",
     "FUEL",
@@ -961,7 +960,6 @@
     "GAME",
     "GAME2",
     "GAMES",
-    "GANG",
     "GAS",
     "GAT",
     "GATA",
@@ -1834,7 +1832,6 @@
     "QCOM3S",
     "QCOMG",
     "QCOMON",
-    "QEPE",
     "QI",
     "QIE",
     "QKA",
@@ -1854,6 +1851,7 @@
     "QQQX",
     "QRL",
     "QTUM",
+    "QUADRA",
     "QUAI",
     "QUBIC",
     "QUID",
@@ -5907,6 +5905,7 @@
     "ZYLO",
     "ZYRA",
     "哈基米",
+    "善绵绵",
     "奶蛙",
     "小股东",
     "币安人生",
