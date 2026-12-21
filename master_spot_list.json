@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-20T18:00:59.668052+00:00",
+  "generated_at": "2026-12-21T19:01:03.884194+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1256,
-      "perp_markets": 571,
-      "total_markets": 5044
+      "spot_markets": 1257,
+      "perp_markets": 573,
+      "total_markets": 4962
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1489,
-      "perp_markets": 1158,
-      "total_markets": 2704
+      "spot_markets": 1480,
+      "perp_markets": 1155,
+      "total_markets": 2690
     },
     "gate": {
       "status": "success",
       "spot_markets": 2117,
       "perp_markets": 1037,
-      "total_markets": 6445
+      "total_markets": 6365
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3647,
-      "perp_markets": 978,
-      "total_markets": 4632
+      "spot_markets": 3648,
+      "perp_markets": 984,
+      "total_markets": 4638
     },
     "kucoin": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 560,
-      "perp_markets": 1225,
-      "total_markets": 3672
+      "spot_markets": 561,
+      "perp_markets": 1229,
+      "total_markets": 3677
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-20T18:00:58.977984+00:00"
+    "generated_at": "2026-12-21T19:01:03.173276+00:00"
   },
-  "total_unique_spot_base_symbols": 5825,
+  "total_unique_spot_base_symbols": 5821,
   "symbols": [
     "0G",
     "1000BONK",
@@ -168,7 +168,6 @@
     "AGI",
     "AGLD",
     "AGON",
-    "AGRO",
     "AGRS",
     "AGT",
     "AI",
@@ -1222,7 +1221,6 @@
     "KGEN",
     "KII",
     "KILO",
-    "KIMCHI",
     "KIP",
     "KISHU",
     "KITE",
@@ -1587,7 +1585,6 @@
     "NSDX",
     "NST",
     "NTH",
-    "NTX",
     "NUM",
     "NUMI",
     "NUTS",
@@ -1646,7 +1643,6 @@
     "OPG",
     "OPINION",
     "OPN",
-    "OPTIMUS",
     "ORAI",
     "ORBIO",
     "ORBR",
@@ -1782,7 +1778,6 @@
     "PORTUMA",
     "POWER",
     "POWR",
-    "PPC",
     "PRAI",
     "PRCL",
     "PREDICT",
@@ -3041,6 +3036,7 @@
     "RGLNG",
     "RGLOB",
     "RGLPI",
+    "RGLTR",
     "RGLUE",
     "RGLW",
     "RGLXY",
