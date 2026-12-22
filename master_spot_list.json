@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-21T19:01:03.884194+00:00",
+  "generated_at": "2026-12-22T20:01:05.898467+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1257,
+      "spot_markets": 1261,
       "perp_markets": 573,
-      "total_markets": 4962
+      "total_markets": 4904
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1480,
+      "spot_markets": 1479,
       "perp_markets": 1155,
-      "total_markets": 2690
+      "total_markets": 2689
     },
     "gate": {
       "status": "success",
-      "spot_markets": 2117,
+      "spot_markets": 2118,
       "perp_markets": 1037,
-      "total_markets": 6365
+      "total_markets": 6340
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3648,
+      "spot_markets": 3649,
       "perp_markets": 984,
-      "total_markets": 4638
+      "total_markets": 4639
     },
     "kucoin": {
       "status": "success",
@@ -40,15 +40,15 @@
     },
     "phemex": {
       "status": "success",
-      "spot_markets": 175,
+      "spot_markets": 169,
       "perp_markets": 151,
       "total_markets": 2071
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 561,
-      "perp_markets": 1229,
-      "total_markets": 3677
+      "spot_markets": 528,
+      "perp_markets": 1224,
+      "total_markets": 3671
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-21T19:01:03.173276+00:00"
+    "generated_at": "2026-12-22T20:01:04.880348+00:00"
   },
-  "total_unique_spot_base_symbols": 5821,
+  "total_unique_spot_base_symbols": 5826,
   "symbols": [
     "0G",
     "1000BONK",
@@ -5235,6 +5235,7 @@
     "STONKBROKER",
     "STORJ",
     "STORM",
+    "STRATO",
     "STRAX",
     "STRCON",
     "STREAM",
@@ -5677,6 +5678,7 @@
     "XIREN",
     "XISRG",
     "XIWM",
+    "XJD",
     "XJNJ",
     "XJPM",
     "XKLAC",
@@ -5696,6 +5698,7 @@
     "XMARA",
     "XMCD",
     "XMEITUAN",
+    "XMELI",
     "XMETA",
     "XMINIMAX",
     "XMN",
@@ -5734,6 +5737,7 @@
     "XORCL",
     "XOSCR",
     "XOUST",
+    "XOXY",
     "XP",
     "XP8",
     "XPANW",
@@ -5812,6 +5816,7 @@
     "XTEAM",
     "XTEM",
     "XTEN",
+    "XTENCENT",
     "XTER",
     "XTLT",
     "XTMF",
