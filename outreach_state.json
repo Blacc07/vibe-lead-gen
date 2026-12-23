@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:01:58.897115+00:00",
+  "generated_at": "2026-12-23T16:00:52.029269+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -56,14 +56,21 @@
       "outreach_message": "Hey Crypt0_Coin — noticed Cryptocurrency Coin is showing about $61,085 in 24h DEX volume and $155,085 in pool liquidity. Thought it could be a good time to explore a perp market for $CRYPTO with Vibe Trading. Open to a quick chat?",
       "outreach_assigned_at": "2026-12-23T10:01:58.897089+00:00",
       "outreach_status": "assigned"
+    },
+    "qavvi": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey Qavvixyz — curious, does Qavvi have plans for a perp market for $QAVVI? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-12-23T16:00:52.029251+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_07",
     "VIBE_DM_02",
     "VIBE_DM_01",
     "VIBE_DM_07",
     "VIBE_DM_06",
-    "VIBE_DM_03"
+    "VIBE_DM_03",
+    "VIBE_DM_07"
   ]
 }
