@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:00:52.029269+00:00",
+  "generated_at": "2026-12-23T17:02:17.118600+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -63,14 +63,35 @@
       "outreach_message": "Hey Qavvixyz — curious, does Qavvi have plans for a perp market for $QAVVI? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
       "outreach_assigned_at": "2026-12-23T16:00:52.029251+00:00",
       "outreach_status": "assigned"
+    },
+    "guacamole": {
+      "outreach_template_id": "VIBE_DM_06",
+      "outreach_angle": "ultra_short",
+      "outreach_message": "Hey guac_gg — quick one: would a perp market for $GUAC be relevant to Guacamole? I'm with Vibe Trading. Happy to share more if it's on your radar.",
+      "outreach_assigned_at": "2026-12-23T17:02:12.140707+00:00",
+      "outreach_status": "assigned"
+    },
+    "shoggoth": {
+      "outreach_template_id": "VIBE_DM_02",
+      "outreach_angle": "market_gap",
+      "outreach_message": "Hey Shoggoth_SOL — $SHOGGOTH doesn't appear to have a perp market on the venues we checked. Vibe Trading helps projects explore launching one. Is this something your team has looked into?",
+      "outreach_assigned_at": "2026-12-23T17:02:14.671287+00:00",
+      "outreach_status": "assigned"
+    },
+    "sino-2": {
+      "outreach_template_id": "VIBE_DM_01",
+      "outreach_angle": "perp_opportunity",
+      "outreach_message": "Hey sino_protocol — has SINO considered a perp market for $SINO? I'm with Vibe Trading, where projects can bring their tokens to perpetual markets. Thought it could be worth exploring for you guys.",
+      "outreach_assigned_at": "2026-12-23T17:02:17.118574+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_02",
-    "VIBE_DM_01",
-    "VIBE_DM_07",
     "VIBE_DM_06",
     "VIBE_DM_03",
-    "VIBE_DM_07"
+    "VIBE_DM_07",
+    "VIBE_DM_06",
+    "VIBE_DM_02",
+    "VIBE_DM_01"
   ]
 }
