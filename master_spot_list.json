@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-23T21:00:54.377002+00:00",
+  "generated_at": "2026-12-24T22:00:56.735967+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1261,
+      "spot_markets": 1260,
       "perp_markets": 573,
-      "total_markets": 4972
+      "total_markets": 5041
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1478,
+      "spot_markets": 1462,
       "perp_markets": 1157,
-      "total_markets": 2689
+      "total_markets": 2673
     },
     "gate": {
       "status": "success",
-      "spot_markets": 2091,
+      "spot_markets": 2092,
       "perp_markets": 1038,
-      "total_markets": 6099
+      "total_markets": 6565
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3649,
-      "perp_markets": 984,
-      "total_markets": 4639
+      "spot_markets": 3648,
+      "perp_markets": 1004,
+      "total_markets": 4662
     },
     "kucoin": {
       "status": "success",
@@ -41,14 +41,14 @@
     "phemex": {
       "status": "success",
       "spot_markets": 169,
-      "perp_markets": 151,
+      "perp_markets": 150,
       "total_markets": 2071
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 528,
-      "perp_markets": 1222,
-      "total_markets": 3670
+      "spot_markets": 529,
+      "perp_markets": 1221,
+      "total_markets": 3669
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-23T21:00:53.758901+00:00"
+    "generated_at": "2026-12-24T22:00:56.120209+00:00"
   },
-  "total_unique_spot_base_symbols": 5799,
+  "total_unique_spot_base_symbols": 5789,
   "symbols": [
     "0G",
     "1000BONK",
@@ -664,6 +664,7 @@
     "CRV3L",
     "CRV3S",
     "CRVUSD",
+    "CRWDON",
     "CRWDX",
     "CRWV3L",
     "CRWV3S",
@@ -710,7 +711,6 @@
     "DBC",
     "DBR",
     "DCR",
-    "DCTY",
     "DDMT",
     "DEB",
     "DEBIT",
@@ -1139,7 +1139,6 @@
     "INTWG",
     "INX",
     "IO",
-    "ION",
     "IONQON",
     "IOST",
     "IOTA",
@@ -1268,7 +1267,6 @@
     "LINK5L",
     "LINK5S",
     "LIQUIDIUM",
-    "LIQUIDV",
     "LISTA",
     "LIT",
     "LIT3L",
@@ -1395,7 +1393,6 @@
     "MGO",
     "MHA",
     "MILADYCULT",
-    "MILLI",
     "MILO",
     "MIN",
     "MINA",
@@ -1417,7 +1414,6 @@
     "MNT",
     "MOB",
     "MOCA",
-    "MOCHI",
     "MODE",
     "MOEW",
     "MOG",
@@ -1425,7 +1421,6 @@
     "MON3L",
     "MON3S",
     "MONAD",
-    "MONTRA",
     "MOODENG",
     "MOODENG3L",
     "MOODENG3S",
@@ -1489,7 +1484,6 @@
     "MYX",
     "NAKA",
     "NANA",
-    "NANO",
     "NAORIS",
     "NAP",
     "NAS1003L",
@@ -2184,7 +2178,6 @@
     "RBELFB",
     "RBEN",
     "RBEP",
-    "RBEPC",
     "RBFAM",
     "RBFC",
     "RBFH",
@@ -2736,7 +2729,6 @@
     "RELV",
     "RELVN",
     "RELVR",
-    "REM",
     "REMA",
     "REMAT",
     "REMB",
@@ -5098,6 +5090,7 @@
     "SKYAI",
     "SKYAI3L",
     "SKYAI3S",
+    "SKYNET",
     "SLC",
     "SLEEPLESSAI",
     "SLP",
@@ -5126,7 +5119,6 @@
     "SNEK",
     "SNOWON",
     "SNPT",
-    "SNSY",
     "SNT",
     "SNTR",
     "SNX",
@@ -5323,7 +5315,6 @@
     "TRB3L",
     "TRB3S",
     "TRCL",
-    "TREAD",
     "TREAT",
     "TREE",
     "TRIA",
@@ -5885,7 +5876,6 @@
     "币安人生",
     "我踏马来了",
     "牛来",
-    "牛逼",
     "老子",
     "龙虾"
   ]
