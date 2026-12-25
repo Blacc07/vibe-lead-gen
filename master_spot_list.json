@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-24T22:00:56.735967+00:00",
+  "generated_at": "2026-12-25T23:01:03.110751+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1260,
       "perp_markets": 573,
-      "total_markets": 5041
+      "total_markets": 4847
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1462,
-      "perp_markets": 1157,
-      "total_markets": 2673
+      "spot_markets": 1450,
+      "perp_markets": 1153,
+      "total_markets": 2657
     },
     "gate": {
       "status": "success",
       "spot_markets": 2092,
-      "perp_markets": 1038,
-      "total_markets": 6565
+      "perp_markets": 1030,
+      "total_markets": 6328
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3648,
+      "spot_markets": 3644,
       "perp_markets": 1004,
-      "total_markets": 4662
+      "total_markets": 4658
     },
     "kucoin": {
       "status": "success",
       "spot_markets": 969,
-      "perp_markets": 734,
-      "total_markets": 1705
+      "perp_markets": 726,
+      "total_markets": 1696
     },
     "kucoinfutures": {
       "status": "success",
       "spot_markets": 0,
-      "perp_markets": 734,
-      "total_markets": 736
+      "perp_markets": 726,
+      "total_markets": 727
     },
     "phemex": {
       "status": "success",
@@ -46,7 +46,7 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 529,
+      "spot_markets": 524,
       "perp_markets": 1221,
       "total_markets": 3669
     },
@@ -85,7 +85,7 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-24T22:00:56.120209+00:00"
+    "generated_at": "2026-12-25T23:01:02.236703+00:00"
   },
   "total_unique_spot_base_symbols": 5789,
   "symbols": [
