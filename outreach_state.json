@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:02:01.440819+00:00",
+  "generated_at": "2026-12-25T06:19:08.100966+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -112,14 +112,21 @@
       "outreach_message": "Hey russelldogcto — curious, does RUSSELL have plans for a perp market for $RUSSELL? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
       "outreach_assigned_at": "2026-12-25T04:02:01.440795+00:00",
       "outreach_status": "assigned"
+    },
+    "alpie": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey 169pi_ai — curious, does Alpie have plans for a perp market for $PIE? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-12-25T06:19:08.100953+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_02",
     "VIBE_DM_01",
     "VIBE_DM_06",
     "VIBE_DM_01",
     "VIBE_DM_03",
+    "VIBE_DM_07",
     "VIBE_DM_07"
   ]
 }
