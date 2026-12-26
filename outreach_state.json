@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:00:48.233347+00:00",
+  "generated_at": "2026-12-26T17:00:49.478902+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -126,14 +126,21 @@
       "outreach_message": "Hey polybearUSDC — $POLYBEAR doesn't appear to have a perp market on the venues we checked. Vibe Trading helps projects explore launching one. Is this something your team has looked into?",
       "outreach_assigned_at": "2026-12-26T08:00:48.233328+00:00",
       "outreach_status": "assigned"
+    },
+    "solpump": {
+      "outreach_template_id": "VIBE_DM_01",
+      "outreach_angle": "perp_opportunity",
+      "outreach_message": "Hey Spumpio — has SOLPUMP considered a perp market for $SOLPUMP? I'm with Vibe Trading, where projects can bring their tokens to perpetual markets. Thought it could be worth exploring for you guys.",
+      "outreach_assigned_at": "2026-12-26T17:00:49.478884+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_06",
     "VIBE_DM_01",
     "VIBE_DM_03",
     "VIBE_DM_07",
     "VIBE_DM_07",
-    "VIBE_DM_02"
+    "VIBE_DM_02",
+    "VIBE_DM_01"
   ]
 }
