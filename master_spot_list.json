@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-27T00:01:03.434290+00:00",
+  "generated_at": "2026-12-28T01:01:09.750855+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1260,
       "perp_markets": 573,
-      "total_markets": 4925
+      "total_markets": 4867
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1448,
-      "perp_markets": 1153,
-      "total_markets": 2655
+      "spot_markets": 1449,
+      "perp_markets": 1154,
+      "total_markets": 2657
     },
     "gate": {
       "status": "success",
       "spot_markets": 2092,
       "perp_markets": 1030,
-      "total_markets": 6282
+      "total_markets": 6258
     },
     "bitget": {
       "status": "success",
@@ -28,9 +28,9 @@
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 969,
+      "spot_markets": 968,
       "perp_markets": 726,
-      "total_markets": 1696
+      "total_markets": 1695
     },
     "kucoinfutures": {
       "status": "success",
@@ -47,8 +47,8 @@
     "bingx": {
       "status": "success",
       "spot_markets": 524,
-      "perp_markets": 1220,
-      "total_markets": 3668
+      "perp_markets": 1216,
+      "total_markets": 3664
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-27T00:01:03.165502+00:00"
+    "generated_at": "2026-12-28T01:01:09.398519+00:00"
   },
-  "total_unique_spot_base_symbols": 5787,
+  "total_unique_spot_base_symbols": 5788,
   "symbols": [
     "0G",
     "1000BONK",
@@ -5875,6 +5875,7 @@
     "我踏马来了",
     "牛来",
     "老子",
+    "量子猫",
     "龙虾"
   ]
 }
