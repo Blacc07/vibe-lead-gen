@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:01:59.465684+00:00",
+  "generated_at": "2026-12-28T15:01:59.643518+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -147,14 +147,21 @@
       "outreach_message": "Hey TinyHumansAISol — has Tiny Humans AI considered a perp market for $TINY? I'm with Vibe Trading, where projects can bring their tokens to perpetual markets. Thought it could be worth exploring for you guys.",
       "outreach_assigned_at": "2026-12-27T21:01:59.465660+00:00",
       "outreach_status": "assigned"
+    },
+    "meme-horse": {
+      "outreach_template_id": "VIBE_DM_03",
+      "outreach_angle": "momentum",
+      "outreach_message": "Hey Meme_Horse1000X — noticed MEME HORSE is showing about $55,546 in 24h DEX volume and $1,349,847 in pool liquidity. Thought it could be a good time to explore a perp market for $MHORSE with Vibe Trading. Open to a quick chat?",
+      "outreach_assigned_at": "2026-12-28T15:01:59.643505+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
     "VIBE_DM_07",
-    "VIBE_DM_07",
     "VIBE_DM_02",
     "VIBE_DM_01",
     "VIBE_DM_06",
-    "VIBE_DM_01"
+    "VIBE_DM_01",
+    "VIBE_DM_03"
   ]
 }
