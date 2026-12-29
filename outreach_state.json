@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:02:01.421292+00:00",
+  "generated_at": "2026-12-29T14:02:01.257880+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -161,14 +161,21 @@
       "outreach_message": "Hey JatevoId — noticed Jatevo is showing about $75,055 in 24h DEX volume and $71,191 in pool liquidity. Thought it could be a good time to explore a perp market for $JTVO with Vibe Trading. Open to a quick chat?",
       "outreach_assigned_at": "2026-12-29T06:02:01.421272+00:00",
       "outreach_status": "assigned"
+    },
+    "live-until-2027": {
+      "outreach_template_id": "VIBE_DM_07",
+      "outreach_angle": "curiosity",
+      "outreach_message": "Hey 2027coinn — curious, does Live Until 2027 have plans for a perp market for $2027? I'm with Vibe Trading and thought there might be an interesting fit. Open to exploring it?",
+      "outreach_assigned_at": "2026-12-29T14:02:01.257865+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_02",
     "VIBE_DM_01",
     "VIBE_DM_06",
     "VIBE_DM_01",
     "VIBE_DM_03",
-    "VIBE_DM_03"
+    "VIBE_DM_03",
+    "VIBE_DM_07"
   ]
 }
