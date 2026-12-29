@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:01:59.643518+00:00",
+  "generated_at": "2026-12-29T06:02:01.421292+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -154,14 +154,21 @@
       "outreach_message": "Hey Meme_Horse1000X — noticed MEME HORSE is showing about $55,546 in 24h DEX volume and $1,349,847 in pool liquidity. Thought it could be a good time to explore a perp market for $MHORSE with Vibe Trading. Open to a quick chat?",
       "outreach_assigned_at": "2026-12-28T15:01:59.643505+00:00",
       "outreach_status": "assigned"
+    },
+    "jatevo": {
+      "outreach_template_id": "VIBE_DM_03",
+      "outreach_angle": "momentum",
+      "outreach_message": "Hey JatevoId — noticed Jatevo is showing about $75,055 in 24h DEX volume and $71,191 in pool liquidity. Thought it could be a good time to explore a perp market for $JTVO with Vibe Trading. Open to a quick chat?",
+      "outreach_assigned_at": "2026-12-29T06:02:01.421272+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_07",
     "VIBE_DM_02",
     "VIBE_DM_01",
     "VIBE_DM_06",
     "VIBE_DM_01",
+    "VIBE_DM_03",
     "VIBE_DM_03"
   ]
 }
