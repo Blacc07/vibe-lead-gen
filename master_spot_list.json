@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-29T02:01:04.307213+00:00",
+  "generated_at": "2026-12-30T02:45:50.056634+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
-      "spot_markets": 1260,
-      "perp_markets": 573,
-      "total_markets": 4821
+      "spot_markets": 1259,
+      "perp_markets": 572,
+      "total_markets": 4753
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1438,
-      "perp_markets": 1153,
-      "total_markets": 2645
+      "spot_markets": 1439,
+      "perp_markets": 1154,
+      "total_markets": 2646
     },
     "gate": {
       "status": "success",
-      "spot_markets": 2092,
+      "spot_markets": 2093,
       "perp_markets": 1029,
-      "total_markets": 6195
+      "total_markets": 6188
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3644,
+      "spot_markets": 3641,
       "perp_markets": 1004,
-      "total_markets": 4658
+      "total_markets": 4657
     },
     "kucoin": {
       "status": "success",
       "spot_markets": 969,
-      "perp_markets": 726,
-      "total_markets": 1696
+      "perp_markets": 725,
+      "total_markets": 1695
     },
     "kucoinfutures": {
       "status": "success",
       "spot_markets": 0,
-      "perp_markets": 726,
-      "total_markets": 727
+      "perp_markets": 725,
+      "total_markets": 726
     },
     "phemex": {
       "status": "success",
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 524,
-      "perp_markets": 1203,
-      "total_markets": 3650
+      "spot_markets": 523,
+      "perp_markets": 1198,
+      "total_markets": 3637
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-29T02:01:04.090984+00:00"
+    "generated_at": "2026-12-30T02:45:49.043740+00:00"
   },
-  "total_unique_spot_base_symbols": 5776,
+  "total_unique_spot_base_symbols": 5772,
   "symbols": [
     "0G",
     "1000BONK",
@@ -612,6 +612,7 @@
     "COAI3S",
     "CODEX",
     "COHRON",
+    "COIN",
     "COINDEPO",
     "COING",
     "COINON",
@@ -1466,7 +1467,6 @@
     "MVL",
     "MVLLG",
     "MVRK",
-    "MWXT",
     "MX",
     "MXLON",
     "MXN",
@@ -2467,7 +2467,7 @@
     "RCOTY",
     "RCOUR",
     "RCPA",
-    "RCPAC",
+    "RCPACY",
     "RCPAY",
     "RCPB",
     "RCPK",
@@ -3465,7 +3465,6 @@
     "RLEVI",
     "RLFTO",
     "RLFUS",
-    "RLGHL",
     "RLGIH",
     "RLGN",
     "RLGND",
@@ -4330,7 +4329,6 @@
     "RSKYW",
     "RSLAB",
     "RSLB",
-    "RSLBT",
     "RSLDB",
     "RSLDE",
     "RSLF",
@@ -4803,7 +4801,6 @@
     "RVPG",
     "RVRDN",
     "RVREX",
-    "RVRNS",
     "RVRSK",
     "RVRSN",
     "RVRT",
@@ -5602,7 +5599,6 @@
     "XEWT",
     "XEWY",
     "XEWZ",
-    "XFLEX",
     "XFLNC",
     "XFLY",
     "XFWDI",
