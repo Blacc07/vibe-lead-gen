@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:07:34.914338+00:00",
+  "generated_at": "2026-12-31T08:00:49.720748+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -175,14 +175,21 @@
       "outreach_message": "Hey 401_JK — $401JK doesn't appear to have a perp market on the venues we checked. Vibe Trading helps projects explore launching one. Is this something your team has looked into?",
       "outreach_assigned_at": "2026-12-31T01:07:34.914323+00:00",
       "outreach_status": "assigned"
+    },
+    "vapi-network": {
+      "outreach_template_id": "VIBE_DM_02",
+      "outreach_angle": "market_gap",
+      "outreach_message": "Hey vAPI_Network — $VAPI doesn't appear to have a perp market on the venues we checked. Vibe Trading helps projects explore launching one. Is this something your team has looked into?",
+      "outreach_assigned_at": "2026-12-31T08:00:49.720732+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_06",
     "VIBE_DM_01",
     "VIBE_DM_03",
     "VIBE_DM_03",
     "VIBE_DM_07",
+    "VIBE_DM_02",
     "VIBE_DM_02"
   ]
 }
