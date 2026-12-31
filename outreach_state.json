@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:00:49.720748+00:00",
+  "generated_at": "2026-12-31T09:00:52.421489+00:00",
   "assignments": {
     "instar": {
       "outreach_template_id": "VIBE_DM_03",
@@ -182,14 +182,21 @@
       "outreach_message": "Hey vAPI_Network — $VAPI doesn't appear to have a perp market on the venues we checked. Vibe Trading helps projects explore launching one. Is this something your team has looked into?",
       "outreach_assigned_at": "2026-12-31T08:00:49.720732+00:00",
       "outreach_status": "assigned"
+    },
+    "bnbtiger": {
+      "outreach_template_id": "VIBE_DM_06",
+      "outreach_angle": "ultra_short",
+      "outreach_message": "Hey bnbtigerogcto — quick one: would a perp market for $BNBTIGEROG be relevant to BNB Tiger OG? I'm with Vibe Trading. Happy to share more if it's on your radar.",
+      "outreach_assigned_at": "2026-12-31T09:00:52.421470+00:00",
+      "outreach_status": "assigned"
     }
   },
   "recent_template_ids": [
-    "VIBE_DM_01",
     "VIBE_DM_03",
     "VIBE_DM_03",
     "VIBE_DM_07",
     "VIBE_DM_02",
-    "VIBE_DM_02"
+    "VIBE_DM_02",
+    "VIBE_DM_06"
   ]
 }
