@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T02:45:50.056634+00:00",
+  "generated_at": "2026-12-31T03:00:57.659581+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1259,
-      "perp_markets": 572,
-      "total_markets": 4753
+      "perp_markets": 571,
+      "total_markets": 4873
     },
     "mexc": {
       "status": "success",
@@ -18,25 +18,25 @@
       "status": "success",
       "spot_markets": 2093,
       "perp_markets": 1029,
-      "total_markets": 6188
+      "total_markets": 6010
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3641,
+      "spot_markets": 3625,
       "perp_markets": 1004,
-      "total_markets": 4657
+      "total_markets": 4639
     },
     "kucoin": {
       "status": "success",
       "spot_markets": 969,
-      "perp_markets": 725,
-      "total_markets": 1695
+      "perp_markets": 730,
+      "total_markets": 1701
     },
     "kucoinfutures": {
       "status": "success",
       "spot_markets": 0,
-      "perp_markets": 725,
-      "total_markets": 726
+      "perp_markets": 730,
+      "total_markets": 731
     },
     "phemex": {
       "status": "success",
@@ -46,7 +46,7 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 523,
+      "spot_markets": 524,
       "perp_markets": 1198,
       "total_markets": 3637
     },
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-30T02:45:49.043740+00:00"
+    "generated_at": "2026-12-31T03:00:56.998625+00:00"
   },
-  "total_unique_spot_base_symbols": 5772,
+  "total_unique_spot_base_symbols": 5757,
   "symbols": [
     "0G",
     "1000BONK",
@@ -269,7 +269,6 @@
     "ARC3L",
     "ARC3S",
     "ARCS",
-    "ARCSOL",
     "AREA",
     "ARG",
     "ARGUS",
@@ -1059,6 +1058,7 @@
     "HIVE",
     "HK503L",
     "HK503S",
+    "HKT",
     "HLN",
     "HMM",
     "HMND",
@@ -1407,6 +1407,7 @@
     "MNDE",
     "MNSRY",
     "MNT",
+    "MNTX",
     "MOB",
     "MOCA",
     "MODE",
@@ -1899,7 +1900,6 @@
     "RAGM",
     "RAGNC",
     "RAGO",
-    "RAGPU",
     "RAGRO",
     "RAGX",
     "RAGYS",
@@ -1967,7 +1967,6 @@
     "RAMLX",
     "RAMN",
     "RAMP",
-    "RAMPG",
     "RAMPH",
     "RAMPL",
     "RAMPX",
@@ -2253,7 +2252,6 @@
     "RBRO",
     "RBROS",
     "RBRSL",
-    "RBRUN",
     "RBRVE",
     "RBRX",
     "RBRZE",
@@ -2345,7 +2343,6 @@
     "RCDE",
     "RCDLR",
     "RCDNA",
-    "RCDNL",
     "RCDNS",
     "RCDP",
     "RCDRE",
@@ -2412,7 +2409,6 @@
     "RCLS",
     "RCLSK",
     "RCLVT",
-    "RCLW",
     "RCLX",
     "RCMBT",
     "RCMC",
@@ -2758,7 +2754,6 @@
     "RERIC",
     "RERIE",
     "RERO",
-    "REROC",
     "REROK",
     "RES",
     "RESAB",
@@ -2779,7 +2774,6 @@
     "RETOR",
     "RETR",
     "RETSY",
-    "REU",
     "REUV",
     "REVCM",
     "REVEX",
@@ -2801,7 +2795,6 @@
     "REXEL",
     "REXK",
     "REXLS",
-    "REXOD",
     "REXP",
     "REXPD",
     "REXPE",
@@ -2925,13 +2918,11 @@
     "RFTAI",
     "RFTDR",
     "RFTGC",
-    "RFTH",
     "RFTI",
     "RFTNT",
     "RFTRE",
     "RFTS",
     "RFTV",
-    "RFUBO",
     "RFUJHY",
     "RFUJIY",
     "RFUL",
@@ -3223,7 +3214,6 @@
     "RIMNM",
     "RIMO",
     "RIMOS",
-    "RIMSR",
     "RIMTX",
     "RIMVT",
     "RINBX",
@@ -3520,7 +3510,6 @@
     "RLSPD",
     "RLSRCY",
     "RLSTR",
-    "RLTBR",
     "RLTC",
     "RLTGO",
     "RLTH",
@@ -3901,7 +3890,6 @@
     "ROSIS",
     "ROSK",
     "ROSPN",
-    "ROSS",
     "ROSW",
     "ROTEX",
     "ROTF",
@@ -3928,7 +3916,6 @@
     "RPAM",
     "RPANW",
     "RPAR",
-    "RPARA",
     "RPARR",
     "RPATH",
     "RPATK",
@@ -4120,7 +4107,6 @@
     "RRBCAA",
     "RRBLX",
     "RRBRK",
-    "RRCAT",
     "RRCI",
     "RRCL",
     "RRCRUY",
@@ -4329,6 +4315,7 @@
     "RSKYW",
     "RSLAB",
     "RSLB",
+    "RSLBT",
     "RSLDB",
     "RSLDE",
     "RSLF",
@@ -4400,7 +4387,6 @@
     "RSPHR",
     "RSPHY",
     "RSPIB",
-    "RSPIR",
     "RSPLV",
     "RSPMD",
     "RSPMO",
@@ -4704,7 +4690,6 @@
     "RUPWK",
     "RURA",
     "RURBN",
-    "RURG",
     "RURGN",
     "RURI",
     "RURNM",
