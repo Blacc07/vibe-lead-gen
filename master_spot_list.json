@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-31T03:00:57.659581+00:00",
+  "generated_at": "2027-01-01T04:00:53.894774+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1259,
       "perp_markets": 571,
-      "total_markets": 4873
+      "total_markets": 4881
     },
     "mexc": {
       "status": "success",
-      "spot_markets": 1439,
-      "perp_markets": 1154,
-      "total_markets": 2646
+      "spot_markets": 1435,
+      "perp_markets": 1156,
+      "total_markets": 2644
     },
     "gate": {
       "status": "success",
-      "spot_markets": 2093,
-      "perp_markets": 1029,
-      "total_markets": 6010
+      "spot_markets": 2092,
+      "perp_markets": 1025,
+      "total_markets": 6452
     },
     "bitget": {
       "status": "success",
-      "spot_markets": 3625,
+      "spot_markets": 3622,
       "perp_markets": 1004,
-      "total_markets": 4639
+      "total_markets": 4636
     },
     "kucoin": {
       "status": "success",
-      "spot_markets": 969,
+      "spot_markets": 970,
       "perp_markets": 730,
       "total_markets": 1701
     },
@@ -46,9 +46,9 @@
     },
     "bingx": {
       "status": "success",
-      "spot_markets": 524,
+      "spot_markets": 525,
       "perp_markets": 1198,
-      "total_markets": 3637
+      "total_markets": 3638
     },
     "hyperliquid": {
       "perp_symbols": 235
@@ -85,9 +85,9 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2026-12-31T03:00:56.998625+00:00"
+    "generated_at": "2027-01-01T04:00:53.515503+00:00"
   },
-  "total_unique_spot_base_symbols": 5757,
+  "total_unique_spot_base_symbols": 5754,
   "symbols": [
     "0G",
     "1000BONK",
@@ -142,7 +142,6 @@
     "ACS",
     "ACT",
     "ACU",
-    "ACX",
     "ADA",
     "ADA3L",
     "ADA3S",
@@ -170,7 +169,6 @@
     "AGT",
     "AI",
     "AIA",
-    "AIAV",
     "AIC",
     "AIDOGE",
     "AIGENSYN",
@@ -918,7 +916,6 @@
     "FOXY",
     "FRAX",
     "FROGGIE",
-    "FRONG",
     "FTRB",
     "FTT",
     "FUEL",
@@ -1534,7 +1531,6 @@
     "NIULAI",
     "NKEON",
     "NKN",
-    "NLS",
     "NMR",
     "NOCK",
     "NODE",
@@ -1574,6 +1570,7 @@
     "OBI",
     "OBOL",
     "OBT",
+    "OCN",
     "OCTA",
     "OFC",
     "OG",
@@ -1720,7 +1717,6 @@
     "PNG",
     "PNT",
     "PNUT",
-    "POIS",
     "POKT",
     "POL",
     "POL3L",
@@ -1815,6 +1811,7 @@
     "QUAI",
     "QUBIC",
     "QUID",
+    "QUOTRON",
     "R2",
     "RA",
     "RAA",
