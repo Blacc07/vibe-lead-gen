@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T04:00:53.894774+00:00",
+  "generated_at": "2027-01-02T05:00:52.767484+00:00",
   "source": "ccxt_cex_spot",
   "stats": {
     "okx": {
       "status": "success",
       "spot_markets": 1259,
       "perp_markets": 571,
-      "total_markets": 4881
+      "total_markets": 4865
     },
     "mexc": {
       "status": "success",
@@ -17,8 +17,8 @@
     "gate": {
       "status": "success",
       "spot_markets": 2092,
-      "perp_markets": 1025,
-      "total_markets": 6452
+      "perp_markets": 1018,
+      "total_markets": 6258
     },
     "bitget": {
       "status": "success",
@@ -85,7 +85,7 @@
     "configured_cex_venues": 7,
     "minimum_required_cex_venues": 4,
     "failed_cex_sources": [],
-    "generated_at": "2027-01-01T04:00:53.515503+00:00"
+    "generated_at": "2027-01-02T05:00:52.152216+00:00"
   },
   "total_unique_spot_base_symbols": 5754,
   "symbols": [
